@@ -1,8 +1,20 @@
 # Skool Daze Enhancer
 
-A mod for the ZX Spectrum Next of the 1984 Spectrum game Skool Daze, by Microsphere, with 256-colour pictures, hardware sprites and a skool that scrolls smoothly. The rules, the timetable and the pace are those of the original. Its start-up is that of SPO/OGE.
+A mod for the ZX Spectrum Next of the 1984 Spectrum game Skool Daze, by Microsphere, with 256-colour pictures, hardware sprites and a skool that scrolls smoothly. The rules, the timetable and the pace are those of the original. Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
+
+<img src="docs/screenshots/staffroom.png" width="256" height="192" alt="ERIC in the staff room, with three teachers near"> <img src="docs/screenshots/lesson.png" width="256" height="192" alt="A lesson with MR CREAK in the Reading Room"> <img src="docs/screenshots/dinner.png" width="256" height="192" alt="A crowd in the dinner hall">
 
 ERIC has to get his report out of the safe in the staff room. Four teachers know the combination, and they only give it away when every shield in the skool flashes.
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Skool Daze Enhancer](https://spun.nextbestnetwork.com/catalogue/1y5fgb). On a Next with SPUN:
+
+```
+.spun get 1y5fgb
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/1y5fgb/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/skool_daze](https://www.stalepixels.com/dev/spooge/skool_daze/).
 
 ## Start it
 
