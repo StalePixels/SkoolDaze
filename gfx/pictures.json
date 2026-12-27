@@ -1,0 +1,16 @@
+{
+ "regions": [
+  {"name": "game", "page": 48, "first": "0x6000",
+   "pieces": [{"file": 1, "offset": 7010, "length": 40960}]}
+ ],
+ "groups": [
+  {"name": "game", "region": "game", "page": 53, "pages": 0, "pictures": []}
+ ],
+ "sets": [
+  {"name": "skool", "first": 0, "count": 224},
+  {"name": "sprites", "first": 0, "count": 256},
+  {"name": "stage", "first": 0, "count": 224}
+ ],
+ "pictures": [],
+ "data": []
+}

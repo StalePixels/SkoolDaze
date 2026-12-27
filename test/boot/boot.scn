@@ -1,0 +1,8 @@
+# The start-up: the NEX finds the original beside it, and Layer 2 has the loading screen.
+put $SKOOL_GAME/build/release/SkoolDaze.nex /skool/skool.nex
+put $SKOOL_GAME/original/skooldaze.tap /skool/skooldaze.tap
+autostart .cd "/skool"
+autostart .nexload skool.nex
+no-network
+layer2 12 end
+seconds 13

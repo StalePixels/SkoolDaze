@@ -1,0 +1,9 @@
+# The demo, with test/next/scroll.lua as PINESY_HARNESS_PROBE.
+put $SKOOL_GAME/build/release/SkoolDaze.nex /skool/skool.nex
+put $SKOOL_GAME/original/skooldaze.tap /skool/skooldaze.tap
+autostart .cd "/skool"
+autostart .nexload skool.nex
+no-network
+mame -nothrottle
+seconds 300
+timeout 100
